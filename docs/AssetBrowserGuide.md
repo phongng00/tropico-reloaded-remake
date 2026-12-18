@@ -217,3 +217,11 @@ public class TropicoAssetBrowser : EditorWindow
 - Unit 8 hướng: `parse_directional_action` (cách ghép slice chẵn/lẻ và khung gốc).
 - Zoom/mip chọn theo `only_zoom`.
 - Dòng lệnh remap bóng `0x80-0x9F`.
+
+## 7. Công cụ xuất asset (Python)
+
+Xem [tools/export_tropico_assets.py](../tools/export_tropico_assets.py). Chỉ dùng thư viện chuẩn của Python 3.8+:
+
+```powershell
+python tools/export_tropico_assets.py "<thư mục cài Tropico>" TropicoGameData/export
+```

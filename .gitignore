@@ -139,3 +139,4 @@ crashlytics-build.properties
 
 # Local extracted Tropico assets (never commit)
 /TropicoGameData/
+/tools/__pycache__
